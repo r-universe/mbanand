@@ -2,6 +2,6 @@
 	path = .registry
 	url = https://github.com/mbanand/mbanand.r-universe.dev
 	branch = HEAD
-[submodule "shiny-webawesome"]
-	path = shiny-webawesome
-	url = https://github.com/mbanand/shiny-webawesome
+[submodule "shiny.webawesome"]
+	path = shiny.webawesome
+	url = https://github.com/mbanand/shiny.webawesome
